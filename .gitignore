@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Build output
+out/
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+
+# Logs
+*.binlog
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
